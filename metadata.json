@@ -1,0 +1,5 @@
+{
+  "name": "StoryLease: Children's Book Rental",
+  "description": "A modern e-commerce platform for renting children's books, featuring a customer portal for browsing and orders, and an admin dashboard for catalog management.",
+  "requestFramePermissions": []
+}
